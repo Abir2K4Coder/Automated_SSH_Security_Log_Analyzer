@@ -1,4 +1,4 @@
-"""Generates a SYNTHETIC auth.log for testing the analyzer (no real data)."""
+
 import random
 
 random.seed(7)
