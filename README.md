@@ -22,3 +22,6 @@ python ssh_log_analyzer.py sample_auth.log --threshold 5 --csv report.csv
 - IPv4 only
 - Cannot detect slow or distributed brute-force attacks
 - sample_auth.log is synthetic test data
+
+## Sample Output
+<img width="1366" height="768" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/c1e9f1f1-a225-48cd-8b4a-d8988abf8dee" />
