@@ -1,12 +1,4 @@
-#!/usr/bin/env python3
-"""
-Automated SSH Security Log Analyzer
-Parses Linux auth logs, extracts source IPs and targeted usernames
-from failed SSH logins, and flags brute-force candidates.
 
-Usage:
-    python ssh_log_analyzer.py sample_auth.log --threshold 5 --csv report.csv
-"""
 import re
 import csv
 import argparse
